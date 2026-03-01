@@ -1,1 +1,1 @@
-# Python-Number_guessing_game
+# Python-Number_guessing_game using random module.
